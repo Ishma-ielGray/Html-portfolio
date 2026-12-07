@@ -6,12 +6,13 @@ const skills = [
   "HTML & CSS",
   "JavaScript",
   "Vue.js",
+  "React.js",
+  "PHP",
   "Python",
   "SQL",
   "Git & GitHub",
   "Bootstrap",
   "Responsive Design",
-  ".NET",
 ];
 </script>
 <template>
@@ -34,7 +35,7 @@ const skills = [
               <i class="timeline-dot"></i>
               <div>
                 <time>2026 - Present</time>
-                <strong>Student at Life Choices Coding Academy</strong>
+                <strong>Student at Life Choices Academy</strong>
               </div>
             </li>
             <li>
